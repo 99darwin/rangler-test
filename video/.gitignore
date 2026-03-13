@@ -1,0 +1,5 @@
+node_modules/
+out/
+public/recording.mov
+*.mov
+*.mp4
